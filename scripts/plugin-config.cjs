@@ -1,0 +1,33 @@
+module.exports = {
+	slug: 'tax-switch-for-woocommerce',
+	pluginFile: 'wdevs-tax-switch.php',
+	versionConstant: 'WDEVS_TAX_SWITCH_VERSION',
+	directories: [ 'admin', 'build', 'includes', 'languages', 'public' ],
+	files: [
+		'index.php',
+		'uninstall.php',
+		'README.txt',
+		'LICENSE.txt',
+		'blueprint.json',
+	],
+	versionFiles: [
+		'block/src/label/block.json',
+		'block/src/switch/block.json',
+	],
+	requiredBuildFiles: [
+		'build/label/block.json',
+		'build/label/index.js',
+		'build/label/index.asset.php',
+		'build/label/view.js',
+		'build/label/view.asset.php',
+		'build/label/style-index.css',
+		'build/switch/block.json',
+		'build/switch/index.js',
+		'build/switch/index.asset.php',
+		'build/switch/view.js',
+		'build/switch/view.asset.php',
+		'build/switch/style-index.css',
+		'build/shared/shared.js',
+		'build/shared/shared.asset.php',
+	],
+};

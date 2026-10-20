@@ -1,24 +1,26 @@
 {
 	"name": "wdevs-tax-switch",
-	"version": "1.8.3",
+	"version": "1.8.4",
 	"description": "Let customers toggle between inclusive and exclusive tax pricing in your WooCommerce store.",
 	"author": "Wijnberg Developments",
 	"license": "GPL-2.0-or-later",
 	"main": "build/switch/index.js",
 	"scripts": {
-		"preinstall": "powershell -Command \"nvm use $(Get-Content .nvmrc)",
-		"prestart": "powershell -Command \"nvm use $(Get-Content .nvmrc)",
 		"build": "wp-scripts build  --webpack-src-dir=block/src",
 		"i18n": "RUN IN PHP WP CLI: wp i18n make-json languages --no-purge --use-map=languages/build.json",
 		"format": "wp-scripts format  --webpack-src-dir=block/src",
 		"lint:css": "wp-scripts lint-style",
 		"lint:js": "wp-scripts lint-js",
 		"packages-update": "wp-scripts packages-update  --webpack-src-dir=block/src",
-		"plugin-zip": "wp-scripts plugin-zip  --webpack-src-dir=block/src --root-folder=tax-switch-for-woocommerce",
+		"plugin-zip": "npm run build && node scripts/build-plugin.cjs",
+		"release-notes": "node scripts/prepare-release.cjs",
+		"version:set": "node scripts/version.cjs",
+		"deploy": "npm run format && npm run plugin-zip",
 		"start": "wp-scripts start --webpack-src-dir=block/src"
 	},
 	"devDependencies": {
-		"@wordpress/scripts": "^32.4.0"
+		"@wordpress/scripts": "^32.4.0",
+		"adm-zip": "^0.5.16"
 	},
 	"dependencies": {
 		"@wordpress/data": "^10.48.1"

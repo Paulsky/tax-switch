@@ -306,15 +306,13 @@ Your contributions are welcome! If you'd like to contribute to the project, feel
 
 ## Development and deployment
 
-To prepare your development work for submission, ensure you have `npm` installed and run `npm run build`. This command compiles the React components and prepares the plugin for deployment.
+See [Building and releasing](RELEASING.md) for Node.js setup, version updates, and GitHub releases.
 
-### Steps:
+Run `npm run deploy` to format the project and create an installable plugin zip.
+The production assets are built automatically before packaging.
+The zip already has the correct filename and root folder; Markdown and development files are excluded.
 
-1. Ensure `npm` is installed.
-2. Navigate to the project root.
-3. Run `npm run build`.
-
-The compiled files are now ready for use. Please ensure your changes adhere to the project's coding standards.
+Pushing a matching `vX.Y.Z` tag publishes a GitHub release and attaches the zip automatically.
 
 ## Security
 

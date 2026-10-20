@@ -1,6 +1,10 @@
 # Changelog
 All notable changes to the Tax Switch for WooCommerce plugin will be documented in this file.
 
+## [1.8.4] - 2026-10-20
+### Updated
+- Checked compatibility with WordPress 7.1.3 and WooCommerce 11.2.1 (code and syntax review)
+
 ## [1.8.3] - 2026-08-22
 ### Updated
 - Increased the minimum required PHP version to 8.0
