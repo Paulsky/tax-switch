@@ -2,8 +2,8 @@
 Contributors: wijnbergdevelopments
 Tags: woocommerce, tax, vat
 Requires at least: 6.1
-Tested up to: 7.1.3
-Stable tag: 1.8.4
+Tested up to: 7.2
+Stable tag: 1.8.5
 Requires PHP: 8.0
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
@@ -290,6 +290,10 @@ The plugin is designed to keep prices consistent in the cart and checkout proces
 
 
 == Changelog ==
+= 1.8.5 =
+* Tested WordPress 7.2
+* Fixed WooCommerce HPOS compatibility declaration for the installed plugin directory
+
 = 1.8.4 =
 * Checked compatibility with WordPress 7.1.3 and WooCommerce 11.2.1 (code and syntax review)
 

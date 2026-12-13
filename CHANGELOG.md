@@ -1,9 +1,15 @@
 # Changelog
 All notable changes to the Tax Switch for WooCommerce plugin will be documented in this file.
 
+## [1.8.5] - 2026-12-13
+### Updated
+- Tested WordPress 7.2
+- Fixed WooCommerce HPOS compatibility declaration for the installed plugin directory
+
 ## [1.8.4] - 2026-10-20
 ### Updated
-- Checked compatibility with WordPress 7.1.3 and WooCommerce 11.2.1 (code and syntax review)
+- Tested WordPress 7.1.3
+- Tested WooCommerce 11.2.1
 
 ## [1.8.3] - 2026-08-22
 ### Updated
