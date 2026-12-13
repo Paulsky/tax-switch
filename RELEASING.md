@@ -73,3 +73,20 @@ without changing its release notes. Use a new version for changes to an already 
 
 If a run fails, inspect its logs. A re-run uses the original tagged commit; a fix on `master`
 is not included until the release tag points to that fix. Prefer a new version tag for a new release.
+
+## Deploy to WordPress.org SVN
+
+After the `release` job succeeds, the `deploy-wp-org` job unpacks `tax-switch-for-woocommerce.zip`
+from the GitHub release and deploys it to WordPress.org SVN (`trunk` and `tags/X.Y.Z`) using
+`10up/action-wordpress-plugin-deploy`. Existing WordPress.org SVN `assets/` are left untouched.
+
+Configure these GitHub Actions secrets once (either as repository secrets or inside the `wordpress-org` environment):
+
+- `SVN_USERNAME`: your WordPress.org username
+- `SVN_PASSWORD`: your WordPress.org password
+
+Optional: add yourself as a required reviewer on the `wordpress-org` environment in GitHub repository settings
+if you want a one-click approval gate before SVN commits.
+
+To deploy an already published GitHub release tag (or test with a dry run), open **Actions → Release plugin → Run workflow**,
+enter the tag (for example `v1.8.5`), and optionally check **Dry run**.
